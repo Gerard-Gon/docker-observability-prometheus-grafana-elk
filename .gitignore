@@ -1,0 +1,27 @@
+Python
+
+pycache/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+Documentos y entregables locales
+
+*.docx
+*.pdf
+*.zip
+
+Archivos temporales y del sistema
+
+.DS_Store
+Thumbs.db
+*.log
+
+Entornos y editores
+
+.env
+.vscode/*
+!.vscode/extensions.json
